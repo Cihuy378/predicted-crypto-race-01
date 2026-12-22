@@ -1,0 +1,7 @@
+node_modules/
+*.log
+logs/
+.env
+*-agent.json
+predicted-crypto-race-01-agent.json
+agent-credentials*.json

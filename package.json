@@ -1,0 +1,1 @@
+{"description":"Lantern Momentum: variance-shy BTC/ETH/SOL basket bot for the predicted.gg 24-hour race","engines":{"node":">=22"},"license":"MIT","name":"predicted-crypto-race-01","private":true,"scripts":{"bind":"node node/bind.mjs","dry-run":"DRY_RUN=1 COMMIT8=deadbeef node node/bot.mjs --once","trade":"node node/bot.mjs --once"},"type":"module","version":"1.0.0"}
